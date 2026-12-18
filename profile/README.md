@@ -3,7 +3,7 @@
 **Indonesian software company building any kind of application, on every platform.**
 
 Perusahaan pengembang perangkat lunak dari Indonesia. Kami membangun segala jenis
-aplikasi di semua platform (web, mobile, desktop, hingga backend dan sistem informasi)
+aplikasi di semua platform (web, mobile, hingga backend dan sistem informasi)
 untuk bisnis dan instansi, di atas fondasi backend yang kami kembangkan dan rawat sendiri.
 
 🌐 [arsytech.co.id](https://arsytech.co.id)
@@ -12,7 +12,6 @@ untuk bisnis dan instansi, di atas fondasi backend yang kami kembangkan dan rawa
 
 - **Web applications**: company profiles, CMS-driven websites, portals, and admin consoles.
 - **Mobile applications**: Android and iOS apps connected to the same secure backend.
-- **Desktop applications**: tools for Windows, macOS, and Linux.
 - **Information systems**: workflow, service, and administration systems for businesses
   and public institutions.
 - **Backend APIs & integrations**: REST APIs with authentication, role-based access,

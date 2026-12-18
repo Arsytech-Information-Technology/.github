@@ -21,8 +21,9 @@ untuk bisnis dan instansi, di atas fondasi backend yang kami kembangkan dan rawa
 
 ## How we build
 
-- **One API contract, two engines.** Our in-house foundations in **Go** and **Python (Flask)**
-  share the same API contract, so the same frontends run on either backend.
+- **One API contract, any stack.** Whatever backend fits your project (Go, Python, Rust,
+  Java, Node.js, or PHP), it speaks the same API contract, so your web and mobile apps
+  (Next.js, Flutter, and more) keep working even if the backend changes.
 - **Nothing gets lost.** Data is append-only and versioned in PostgreSQL: every change is
   a new version with who and when, enforced by the database itself.
 - **Secure by default.** Argon2id passwords, short-lived JWTs with rotating refresh tokens,

@@ -31,10 +31,22 @@ untuk bisnis dan instansi, di atas fondasi backend yang kami kembangkan dan rawa
 - **Measured, not guessed.** Changes ship through pull requests with green CI against real
   PostgreSQL, and performance decisions are backed by benchmarks.
 
-## Stack
+## Tech stack
 
-Go · Python (Flask) · TypeScript (Next.js) · PHP (Laravel) · PostgreSQL, plus the right
-tool for each platform, chosen per project.
+Open source, mature, and widely used, so your system never depends on a single vendor.
+No single technology fits every project: we choose per project based on scale, budget,
+long-term maintenance, and the systems you already have.
+
+| | |
+|---|---|
+| **Languages** | Go · JavaScript · TypeScript · Python · Java · Kotlin · Dart · Rust · Ruby · PHP · Swift · SQL |
+| **Frontend** | Next.js · React · Vue.js · Nuxt · Tailwind CSS |
+| **Mobile** | Flutter · Jetpack Compose · SwiftUI · React Native |
+| **Backend** | Gin · Spring Boot · Express.js · Flask · Laravel · Django · FastAPI · NestJS · Ruby on Rails |
+| **Databases** | PostgreSQL · MySQL · MongoDB · Redis · SQLite |
+| **Cloud & DevOps** | Docker · Nginx · GitHub Actions · Linux · Git |
+
+More on how we choose: [arsytech.co.id/teknologi](https://arsytech.co.id/teknologi).
 
 ## Contact
 

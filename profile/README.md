@@ -1,20 +1,24 @@
 # PT Arsytech Information Technology
 
-**Indonesian software company building secure, production-ready web platforms and backend foundations.**
+**Indonesian software company building any kind of application, on every platform.**
 
-Perusahaan pengembang perangkat lunak dari Indonesia. Kami membangun aplikasi web, panel
-administrasi, dan sistem informasi untuk bisnis dan instansi, di atas fondasi backend
-yang kami kembangkan dan rawat sendiri.
+Perusahaan pengembang perangkat lunak dari Indonesia. Kami membangun segala jenis
+aplikasi di semua platform (web, mobile, desktop, hingga backend dan sistem informasi)
+untuk bisnis dan instansi, di atas fondasi backend yang kami kembangkan dan rawat sendiri.
 
 🌐 [arsytech.co.id](https://arsytech.co.id)
 
 ## What we build
 
-- **Web platforms**: company profiles, CMS-driven websites, and admin consoles.
+- **Web applications**: company profiles, CMS-driven websites, portals, and admin consoles.
+- **Mobile applications**: Android and iOS apps connected to the same secure backend.
+- **Desktop applications**: tools for Windows, macOS, and Linux.
 - **Information systems**: workflow, service, and administration systems for businesses
   and public institutions.
-- **Backend APIs**: REST APIs with authentication, role-based access, two-factor login,
-  audit history, and media management built in.
+- **Backend APIs & integrations**: REST APIs with authentication, role-based access,
+  two-factor login, audit history, and media management built in; integrations with
+  third-party services and AI.
+- **Automation**: scripts and services that check, monitor, and automate routine work.
 
 ## How we build
 
@@ -29,7 +33,8 @@ yang kami kembangkan dan rawat sendiri.
 
 ## Stack
 
-Go · Python (Flask) · TypeScript (Next.js) · PHP (Laravel) · PostgreSQL
+Go · Python (Flask) · TypeScript (Next.js) · PHP (Laravel) · PostgreSQL, plus the right
+tool for each platform, chosen per project.
 
 ## Contact
 

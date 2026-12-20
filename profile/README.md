@@ -21,9 +21,9 @@ untuk bisnis dan instansi, di atas fondasi backend yang kami kembangkan dan rawa
 
 ## How we build
 
-- **One API contract, any stack.** Whatever backend fits your project (Go, Python, Rust,
-  Java, Node.js, or PHP), it speaks the same API contract, so your web and mobile apps
-  (Next.js, Flutter, and more) keep working even if the backend changes.
+- **One API contract, any stack.** Our Go and Python foundations share one API contract,
+  and every other stack we deliver for you follows that same contract, so your web and
+  mobile apps (Next.js, Flutter, and more) keep working even if the backend changes.
 - **Nothing gets lost.** Data is append-only and versioned in PostgreSQL: every change is
   a new version with who and when, enforced by the database itself.
 - **Secure by default.** Argon2id passwords, short-lived JWTs with rotating refresh tokens,
@@ -42,7 +42,7 @@ long-term maintenance, and the systems you already have.
 | **Languages** | Go · JavaScript · TypeScript · Python · Java · Kotlin · Dart · Rust · Ruby · PHP · Swift · SQL |
 | **Frontend** | Next.js · React · Vue.js · Nuxt · Tailwind CSS |
 | **Mobile** | Flutter · Jetpack Compose · SwiftUI · React Native |
-| **Backend** | Gin · Spring Boot · Express.js · Flask · Laravel · Django · FastAPI · NestJS · Ruby on Rails |
+| **Backend** | Go (net/http) · Spring Boot · Express.js · Flask · Laravel · Django · FastAPI · NestJS · Ruby on Rails |
 | **Databases** | PostgreSQL · MySQL · MongoDB · Redis · SQLite |
 | **Cloud & DevOps** | Docker · Nginx · GitHub Actions · Linux · Git |
 
